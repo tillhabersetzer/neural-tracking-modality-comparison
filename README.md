@@ -1,7 +1,7 @@
 # Comparing neurophysiological correlates of speech-in-noise perception across MEG, EEG and ear-EEG
 
 This repository contains the code and analysis pipelines accompanying the article: **"Comparing neurophysiological correlates of speech-in-noise perception across MEG, EEG and ear-EEG"**. 
-* **Article:** 
+* **Article:** [Preprint available on bioRxiv](https://www.biorxiv.org/content/10.64898/2026.07.31.741889v1)
 * **Code archived with Zenodo:** 
 * **Dataset:** 
 
